@@ -16,4 +16,4 @@ TypeScript · JavaScript · React · Node / Express · MongoDB · Vercel · Rend
 
 Most of my code is private because it runs real orders. The work itself is here:
 
-**[jointprinting.com/galaxy](https://jointprinting.com/galaxy)** · [LinkedIn](https://www.linkedin.com/in/nathaniel-shochat)
+**[jointprinting.com/portfolio](https://jointprinting.com/portfolio)** · [LinkedIn](https://www.linkedin.com/in/nathaniel-shochat)
